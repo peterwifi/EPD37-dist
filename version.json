@@ -1,10 +1,10 @@
 {
-  "versionCode": 35,
-  "versionName": "1.14-icon",
-  "size": 160621,
-  "sha256": "ddef4a545ffbfa1f2bc9ac87e128c18c6f8197baa76d509e34ab26c7698ba603",
-  "url": "https://cdn.jsdelivr.net/gh/peterwifi/EPD37-dist@68948f4facd483a0e762ab2e0be31e07e75e29ede805b898c5fd9d31b9360693/EPD37-release.bin",
-  "urlFallback": "https://testingcf.jsdelivr.net/gh/peterwifi/EPD37-dist@68948f4facd483a0e762ab2e0be31e07e75e29ede805b898c5fd9d31b9360693/EPD37-release.bin",
-  "urlFallback2": "https://gcore.jsdelivr.net/gh/peterwifi/EPD37-dist@68948f4facd483a0e762ab2e0be31e07e75e29ede805b898c5fd9d31b9360693/EPD37-release.bin",
-  "note": "首次发布：BLE 推图 3 秒、UI 精简、正式图标"
+  "versionCode": 37,
+  "versionName": "1.16-test",
+  "size": 164717,
+  "sha256": "52f45ef1a058bf003d9903a2710cea1511417973afb368ed2703c0c3202459e8",
+  "url": "https://cdn.jsdelivr.net/gh/peterwifi/EPD37-dist@8be21df6006e78312a48618c8c30964a127f2e31129cb0ccf557dc22e9f3b0ca/EPD37-release.bin",
+  "urlFallback": "https://testingcf.jsdelivr.net/gh/peterwifi/EPD37-dist@8be21df6006e78312a48618c8c30964a127f2e31129cb0ccf557dc22e9f3b0ca/EPD37-release.bin",
+  "urlFallback2": "https://gcore.jsdelivr.net/gh/peterwifi/EPD37-dist@8be21df6006e78312a48618c8c30964a127f2e31129cb0ccf557dc22e9f3b0ca/EPD37-release.bin",
+  "note": "验证自更新链路"
 }
