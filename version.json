@@ -1,0 +1,9 @@
+{
+  "versionCode": 35,
+  "versionName": "1.14-icon",
+  "size": 160621,
+  "sha256": "ddef4a545ffbfa1f2bc9ac87e128c18c6f8197baa76d509e34ab26c7698ba603",
+  "url": "https://cdn.jsdelivr.net/gh/peterwifi/EPD37-dist@v1.14-icon/EPD37-release.apk",
+  "urlFallback": "https://peterwifi.github.io/EPD37-dist/EPD37-release.apk",
+  "note": "六色墨水屏 BLE 推图，约 3 秒传完一帧"
+}
