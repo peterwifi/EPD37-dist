@@ -2,9 +2,9 @@
   "versionCode": 37,
   "versionName": "1.16-test",
   "size": 164717,
-  "sha256": "52f45ef1a058bf003d9903a2710cea1511417973afb368ed2703c0c3202459e8",
-  "url": "https://cdn.jsdelivr.net/gh/peterwifi/EPD37-dist@8be21df6006e78312a48618c8c30964a127f2e31129cb0ccf557dc22e9f3b0ca/EPD37-release.bin",
-  "urlFallback": "https://testingcf.jsdelivr.net/gh/peterwifi/EPD37-dist@8be21df6006e78312a48618c8c30964a127f2e31129cb0ccf557dc22e9f3b0ca/EPD37-release.bin",
-  "urlFallback2": "https://gcore.jsdelivr.net/gh/peterwifi/EPD37-dist@8be21df6006e78312a48618c8c30964a127f2e31129cb0ccf557dc22e9f3b0ca/EPD37-release.bin",
-  "note": "验证自更新链路"
+  "sha256": "4099bae9705c92cf03803028a25c64e0d89bf4572d601cdbc29b83f26cc6439c",
+  "url": "https://cdn.jsdelivr.net/gh/peterwifi/EPD37-dist@c55328c9e5f643048c81bff1b4acaac4801ed8c3ff1f809e574e2b1328f7600f/EPD37-release.bin",
+  "urlFallback": "https://testingcf.jsdelivr.net/gh/peterwifi/EPD37-dist@c55328c9e5f643048c81bff1b4acaac4801ed8c3ff1f809e574e2b1328f7600f/EPD37-release.bin",
+  "urlFallback2": "https://gcore.jsdelivr.net/gh/peterwifi/EPD37-dist@c55328c9e5f643048c81bff1b4acaac4801ed8c3ff1f809e574e2b1328f7600f/EPD37-release.bin",
+  "note": "版本描述改走 raw 镜像，避开 jsDelivr 分支缓存"
 }
